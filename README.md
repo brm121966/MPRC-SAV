@@ -1,5 +1,4 @@
-# MPRC-SAV — MPRC-Set Auto Volume v0.14.23
-MPRC-Set Auto Volume for Dune-HD
+# MPRC-SAV — MPRC-Set Auto Volume for Dune-HD [v0.14.23]
 ==========================================
 
 # PLUGIN SETTINGS
