@@ -70,7 +70,7 @@ The background service is started through Dune Global Plugin Actions:
 ## INSTALLATION / UNINSTALLATION
 
 ### Installation
-1. Copy the plugin ZIP package ![MPRC_SAV](plugin/dune_plugin_MPRC-SAV_v0.14.34.zip) to a location accessible from your Dune HD player.
+1. Copy the plugin ZIP package [MPRC_SAV](plugin) to a location accessible from your Dune HD player.
 2. Install the plugin using the standard Dune HD plugin installation procedure.
 3. After installation is complete, open the MPRC-SAV settings screen.
 4. Configure **Auto load volume**, **Auto save volume**, and other settings as required.
