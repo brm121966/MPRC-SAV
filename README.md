@@ -100,3 +100,5 @@ Application name in the plugin list: `MPRC-SAV`.
 Screen title: `MPRC-Set Auto Volume`.
 Current version: `0.14.xx`.
 
+[img/screenshot61.png]
+
