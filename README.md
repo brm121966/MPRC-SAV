@@ -101,5 +101,6 @@ Screen title: `MPRC-Set Auto Volume`.
 Current version: `0.14.xx`.
 
 ![MPRC_SAV](Img/screenshot61.png)
+![MPRC_SAV](Img/screenshot62.png)
 
 
