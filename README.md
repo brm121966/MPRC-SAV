@@ -1,5 +1,5 @@
 # MPRC-SAV
-**MPRC-Set Auto Volume for Dune HD [v0.14.26]**
+**MPRC-Set Auto Volume for Dune HD [v0.14.xx]**
 ==========================================
 
 A plugin for Dune HD designed to automatically load and save volume levels depending on the currently selected or playing media content.
