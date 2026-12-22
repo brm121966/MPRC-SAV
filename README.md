@@ -3,8 +3,8 @@
 ==========================================
 
 A plugin for Dune HD designed to automatically load and save volume levels depending on the currently selected or playing media content.
-
 MPRC-SAV allows you to assign an individual volume level to folders containing movies, TV series, and other media files. Volume settings are stored directly in the `dune_folder.txt` file in the corresponding folder.
+Tested on Dune HD Pro Vision 4K Solo.
 
 ## MAIN FEATURES
 
